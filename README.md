@@ -10,18 +10,20 @@ Theme: Professional Navy Blue | White | Light Grey
 <!-- Responsive Light/Dark Header Banner -->
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:12372A,100:1B5E20&height220&section=header&text=Naveen%20Kumar%20S&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35">
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header">
+
   <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,100:388E3C&height=220&section=header&text=Naveen%20Kumar%20S&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35">
-  <img width="100%" alt="Naveen Kumar S GitHub Banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,100:388E3C&height=160&section=header&text=Naveen%20Kumar%20S&fontSize=28&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35">
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header">
+
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header"
+    alt="Naveen Kumar S GitHub Banner">
 </picture>
 
 # Hey there, I'm Naveen Kumar S 👋
 
 ### IT Graduate | Python & SQL | Generative AI Trainee
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=486581&center=true&vCenter=true&width=650&lines=Learning+Python+and+SQL;Exploring+Generative+AI;Building+Practical+Projects;Improving+My+Problem-Solving+Skills" alt="Typing SVG" />
 
 <br/>
 
@@ -183,8 +185,13 @@ Chennai, India
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Naveen-peace&bg_color=FFFFFF&color=243B53&line=486581&point=102A43&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<div align="center">
 
+<img width="95%"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naveen-peace&bg_color=FFFFFF&color=243B53&line=486581&point=102A43&area=true&hide_border=true"
+alt="GitHub Activity Graph"/>
+
+</div>
 </div>
 
 ---
@@ -267,6 +274,6 @@ Enable GitHub Actions in repository settings.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B53,100:486581&height=120&section=footer" width="100%" alt="Professional Navy Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=footer" width="100%" alt="Purple Footer" />
 
 </div>
