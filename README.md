@@ -61,9 +61,7 @@ I enjoy learning new technologies, practising programming fundamentals, and impr
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/profile.webp" width="250" alt="Naveen Kumar S Profile Photo" />
-
-<br/><br/>
+<img src="./assest/naveen_img.png" width="250" alt="Naveen Kumar S Profile Photo" />
 
 **Naveen Kumar S**
 
