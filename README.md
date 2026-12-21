@@ -1,75 +1,138 @@
-<!--
-=========================================================
-NAVEEN KUMAR S | GITHUB PROFILE README
-Theme: Professional Navy Blue | White | Light Grey
-=========================================================
--->
 
-<div align="center">
+<!-- =====================================================
+     NAVEEN KUMAR S | PROFESSIONAL GITHUB PROFILE
+     Theme: Dark Forest Green + Green Glow
+     Main: #2E6F40 | Dark: #0F2515
+====================================================== -->
 
-<!-- Responsive Light/Dark Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header">
+<!-- HEADER -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2515,50:2E6F40,100:0F2515&height=170&section=header&text=Naveen%20Kumar%20S&fontSize=38&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn"
+    width="100%"
+    alt="Naveen Kumar S Header"
+  />
+</p>
 
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header">
+<!-- TYPING INTRO -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=65C982&center=true&vCenter=true&width=650&lines=IT+Graduate+%7C+Python+%26+SQL;Generative+AI+Trainee;Learning+Today.+Building+Tomorrow."
+    alt="Typing SVG"
+  />
+</p>
 
-  <img width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=header"
-    alt="Naveen Kumar S GitHub Banner">
-</picture>
-
-# Hey there, I'm Naveen Kumar S 👋
-
-### IT Graduate | Python & SQL | Generative AI Trainee
-
-
-<br/>
-
-[![GitHub followers](https://img.shields.io/github/followers/Naveen-peace?style=for-the-badge&logo=github&color=243B53&labelColor=102A43)](https://github.com/Naveen-peace)
-[![GitHub Stars](https://img.shields.io/github/stars/Naveen-peace?style=for-the-badge&logo=github&color=486581&labelColor=102A43)](https://github.com/Naveen-peace?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=Naveen-peace&style=for-the-badge&color=486581&label=PROFILE+VIEWS)
-
-<br/>
-
-📍 Chennai, Tamil Nadu, India
-
-</div>
+<!-- SOCIAL LINKS -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/naveen-kumar-s2014/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-2E6F40?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F2515" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Naveen-peace" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-2E6F40?style=for-the-badge&logo=github&logoColor=white&labelColor=0F2515" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:naveenkumarsri.14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-2E6F40?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F2515" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://naveenkumarprofile.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-2E6F40?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F2515" alt="Portfolio"/>
+  </a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Naveen-peace&label=PROFILE%20VIEWS&color=2E6F40&style=flat-square" alt="Profile Views"/>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ABOUT ME -->
+<h2 align="center">🟢 About Me</h2>
 
-<table>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=65C982&center=true&vCenter=true&width=600&height=28&lines=Learning+new+technologies.;Practising+one+problem+at+a+time.;Building+my+career+in+IT." alt="About Me Typing"/>
+</p>
+
+<p align="center">
+  <img src="./assest/naveen_img.png" width="190" alt="Naveen Kumar S Profile Photo"/>
+</p>
+
+<p align="center">
+  Hey! I'm <b>Naveen Kumar S</b>, a B.Tech Information Technology graduate from Chennai, India.<br/>
+  I have foundational knowledge of <b>Python and MySQL</b> and am currently pursuing <b>Generative AI training at TechPanda</b>.<br/>
+  I enjoy learning programming fundamentals, solving logical problems and improving my technical knowledge through practical exercises.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Growing-0F2515?style=flat-square" alt="Status"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Degree-B.Tech%20IT-2E6F40?style=flat-square" alt="Degree"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Focus-Python%20%26%20SQL-0F2515?style=flat-square" alt="Focus"/>
+</p>
+
+<p align="center">
+  🐍 <b>Currently Learning:</b> Python, SQL and Generative AI.<br/>
+  🏅 <b>Achievement:</b> HackerRank 5-Star Gold Badge in SQL.<br/>
+  ⚡ <b>Philosophy:</b> <i>"One concept at a time. One problem at a time."</i>
+</p>
+
+<table width="100%" border="0" align="center">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <h4>🎓 Education</h4>
+      <p><b>B.Tech Information Technology</b><br/><sub>St. Peter's College of Engineering and Technology</sub></p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h4>🌱 Current Learning</h4>
+      <p><b>Python & SQL</b><br/><sub>Programming fundamentals and database concepts</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <h4>🤖 Generative AI</h4>
+      <p><b>TechPanda Training</b><br/><sub>October 2026 – Present</sub></p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h4>💼 Career Goal</h4>
+      <p><b>Entry-Level IT Opportunity</b><br/><sub>Learning, contributing and growing professionally</sub></p>
+    </td>
+  </tr>
+</table>
+
+<!-- CAREER FOCUS -->
+<h2 align="center">🎯 Career Focus & Learning</h2>
+
+<table width="100%">
 <tr>
-<td width="65%" valign="middle">
+<td width="50%" align="center" valign="middle">
 
-I'm a **B.Tech Information Technology graduate** with foundational knowledge of Python and MySQL, currently pursuing Generative AI training.
+### 🐍 Python & SQL
 
-I enjoy learning new technologies, practising programming fundamentals, and improving my problem-solving skills through daily coding exercises and practical assessments.
-
-- 🎓 B.Tech in Information Technology – 2025
-- 💻 Learning and practising Python programming
-- 🗄️ Practising SQL and MySQL database concepts
-- 🤖 Currently pursuing Generative AI training at TechPanda
-- 🏅 HackerRank 5-Star Gold Badge in SQL
-- 🚀 Interested in Python, SQL, Generative AI and IT development
-- 📚 Continuously learning through practical projects and assessments
-
-**Career Goal:** Seeking an entry-level IT opportunity where I can apply my technical knowledge, learn new technologies, and grow professionally.
+Practising programming fundamentals, database queries and problem-solving.
 
 </td>
+<td width="50%" align="center" valign="middle">
 
-<td width="35%" align="center" valign="middle">
+### 🤖 Generative AI
 
-<img src="./assest/naveen_img.png" width="250" alt="Naveen Kumar S Profile Photo" />
+Developing foundational knowledge through ongoing training.
 
-**Naveen Kumar S**
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle">
 
-IT Graduate
+### 📚 Practical Learning
 
-Chennai, India
+Daily coding exercises, weekly assessments and projects.
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+### 💼 Career Goal
+
+Seeking an entry-level IT role to apply my knowledge and grow.
 
 </td>
 </tr>
@@ -77,203 +140,270 @@ Chennai, India
 
 ---
 
-## 🛠️ Technical Skills
+<!-- FEATURED PROJECTS -->
+<h2 align="center">🚀 Featured Projects</h2>
 
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python&theme=light" />
-
-### Database Technologies
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=light" />
-
-### Web Technologies
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=light" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
-
-### Currently Exploring
-
-**Generative AI | Python Programming | SQL | Problem Solving**
-
-</div>
-
----
-
-## 📂 Projects & Practical Learning
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 
 ### 🐍 Python Programming Practice
 
-- Practising Python fundamentals, loops, functions and data structures.
-- Solving daily programming exercises and logical problems.
-- Completing weekly practical assessments.
-- Maintaining practice programs and learning exercises on GitHub.
+Practising Python fundamentals, loops, functions, data structures and problem-solving exercises.
 
-🔗 **Repository:** [Python Programming Practice](https://github.com/Naveen-peace/Python)
+<img src="https://img.shields.io/badge/Python-2E6F40?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Coding-Practice-0F2515?style=flat-square" alt="Coding Practice"/>
+
+<br/><br/>
+
+<a href="https://github.com/Naveen-peace/Python">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2E6F40?style=for-the-badge&logo=github&logoColor=white" alt="View Python Project"/>
+</a>
+
+</td>
+<td width="50%" align="center" valign="top">
 
 ### 🗄️ SQL & MySQL Practice
 
-- Completed five weeks of practical SQL assessments.
-- Practising database queries and core SQL concepts.
-- Maintaining SQL practice solutions and assessment tasks.
-- Strengthening database querying and problem-solving skills.
+Completed five weeks of practical SQL assessments covering database queries and core concepts.
 
-🔗 **Repository:** [SQL & MySQL Practice](https://github.com/Naveen-peace/MySQL_Task)
+<img src="https://img.shields.io/badge/SQL-2E6F40?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/MySQL-Practice-0F2515?style=flat-square" alt="MySQL"/>
+
+<br/><br/>
+
+<a href="https://github.com/Naveen-peace/MySQL_Task">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-2E6F40?style=for-the-badge&logo=github&logoColor=white" alt="View SQL Project"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="middle">
 
 ### 🌐 Personal Portfolio Website
 
-- Created and deployed a personal portfolio website.
-- Showcases projects, coding profiles and technical learning.
-
-🔗 **Live Portfolio:** [naveenkumarprofile.netlify.app](https://naveenkumarprofile.netlify.app/)
-
----
-
-## 💼 Work Experience
-
-### Frontend Developer | Orthoberry Inc / Alchem Digital
-**September 2024 – March 2025**
-
-- Contributed to the development of a health-tech web application for patient insurance verification and appointment booking.
-- Built an administrative dashboard for managing orthodontic treatment plans, pricing, custom forms and doctor availability.
-- Supported application features designed to improve administrative and patient-related workflows.
-
-### Technical Trainee | Brakes India
-**January 2020 – July 2022**
-
-- Handled line-leader responsibilities, including final product quality checks and assembly-line inspections.
-- Coordinated daily operational tasks among team members.
-- Operated manufacturing machinery and followed workplace safety procedures.
-- Presented product specifications and quality compliance information during audits.
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Duration | Score |
-|---|---|---|---|
-| B.Tech – Information Technology | St. Peter's College of Engineering and Technology, Avadi | 2022–2025 | 80% |
-| Diploma – Mechanical Engineering | Sri Durgadevi Polytechnic College, Kavaraipettai | 2016–2019 | 78% |
-
----
-
-## 📚 Training & Achievements
-
-- **Generative AI Course:** TechPanda – October 2026 to Present.
-- **HackerRank:** 5-Star Gold Badge in SQL.
-
-🔗 [View HackerRank Profile](https://www.hackerrank.com/profile/naveenshark49)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Naveen-peace&show_icons=true&hide_border=true&title_color=243B53&icon_color=486581&text_color=52606D&bg_color=FFFFFF" alt="GitHub Statistics" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-peace&layout=compact&hide_border=true&title_color=243B53&text_color=52606D&bg_color=FFFFFF" alt="Most Used Languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Naveen-peace&theme=default&hide_border=true&ring=243B53&fire=486581&currStreakLabel=243B53&sideLabels=243B53&dates=52606D" alt="GitHub Contribution Streak" />
-
-<br/><br/>
-
-<div align="center">
-
-<img width="95%"
-src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naveen-peace&bg_color=FFFFFF&color=243B53&line=486581&point=102A43&area=true&hide_border=true"
-alt="GitHub Activity Graph"/>
-
-</div>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<!--
-GITHUB ACTION SETUP:
-
-Create this file:
-.github/workflows/snake.yml
-
-Configure the Platane/snk GitHub Action to generate:
-dist/github-contribution-grid-snake.svg
-dist/github-contribution-grid-snake-dark.svg
-
-Publish generated files to the output branch.
-Enable GitHub Actions in repository settings.
--->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation"
-    src="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/naveen-kumar-s2014/">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/Naveen-peace">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-243B53?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="mailto:naveenkumarsri.14@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-B54747?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+A personal website showcasing my projects, coding profiles and technical learning.
 
 <a href="https://naveenkumarprofile.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-486581?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-2E6F40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌱 Currently Learning
+<!-- TECH STACK -->
+<h2 align="center">🛠️ Tech Stack & Skills</h2>
 
-<div align="center">
+<p align="center"><b>Programming & Database</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python and MySQL"/>
+</p>
 
-| Area | Focus |
-|---|---|
-| Python | Fundamentals, functions, loops and problem solving |
-| SQL | Queries, database concepts and practical assessments |
-| Generative AI | Core concepts and ongoing training |
-| Development | Git, GitHub and practical projects |
+<p align="center"><b>Web Technologies</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML CSS Tailwind"/>
+</p>
 
-</div>
+<p align="center"><b>Development Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub VS Code"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE%20AI-2E6F40?style=flat-square&labelColor=0F2515" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/PROBLEM%20SOLVING-2E6F40?style=flat-square&labelColor=0F2515" alt="Problem Solving"/>
+</p>
 
 ---
 
-<div align="center">
+<!-- EXPERIENCE -->
+<h2 align="center">💼 Professional Experience</h2>
 
-### 💡 One Concept at a Time. One Problem at a Time.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-**Always Learning | Always Improving | Always Building**
+### Frontend Developer
 
-<br/>
+**Orthoberry Inc / Alchem Digital**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:360f5a,100:1c0333&height=100&section=footer" width="100%" alt="Purple Footer" />
+<sub>September 2024 – March 2025</sub>
 
-</div>
+- Contributed to a health-tech application for patient insurance verification and appointment booking.
+- Built an administrative dashboard for treatment plans, pricing, custom forms and doctor availability.
+- Supported features for administrative and patient workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### Technical Trainee
+
+**Brakes India**
+
+<sub>January 2020 – July 2022</sub>
+
+- Performed product quality checks and assembly-line inspections.
+- Coordinated daily operational tasks among team members.
+- Operated manufacturing machinery and followed safety procedures.
+- Supported quality compliance during audits.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- EDUCATION -->
+<h2 align="center">🎓 Education</h2>
+
+<table align="center" width="100%">
+<tr>
+<th align="left">Qualification</th>
+<th align="left">Institution</th>
+<th align="center">Score</th>
+</tr>
+<tr>
+<td>B.Tech – Information Technology</td>
+<td>St. Peter's College of Engineering and Technology</td>
+<td align="center">80%</td>
+</tr>
+<tr>
+<td>Diploma – Mechanical Engineering</td>
+<td>Sri Durgadevi Polytechnic College</td>
+<td align="center">78%</td>
+</tr>
+</table>
+
+---
+
+<!-- TRAINING AND ACHIEVEMENTS -->
+<h2 align="center">🏆 Training & Achievements</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative%20AI-TechPanda-2E6F40?style=for-the-badge&logo=openai&logoColor=white&labelColor=0F2515" alt="Generative AI Training"/>
+  <img src="https://img.shields.io/badge/SQL-5%20Star%20Gold%20Badge-2E6F40?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=0F2515" alt="HackerRank SQL Badge"/>
+</p>
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/naveenshark49">
+    <img src="https://img.shields.io/badge/VIEW%20HACKERRANK%20PROFILE-2E6F40?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Profile"/>
+  </a>
+</p>
+
+---
+
+<!-- GITHUB ANALYTICS -->
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Naveen-peace&show_icons=true&hide_border=true&bg_color=0F2515&title_color=65C982&text_color=E5F5E9&icon_color=65C982"
+    width="49%"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-peace&layout=compact&hide_border=true&bg_color=0F2515&title_color=65C982&text_color=E5F5E9"
+    width="49%"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Naveen-peace&hide_border=true&background=0F2515&ring=65C982&fire=2E6F40&currStreakLabel=65C982&sideLabels=E5F5E9&dates=A7C9AF&currStreakNum=FFFFFF&sideNums=FFFFFF"
+    width="65%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Naveen-peace&bg_color=0F2515&color=E5F5E9&line=65C982&point=FFFFFF&area=true&hide_border=true"
+    width="95%"
+    alt="Naveen's GitHub Activity Graph"
+  />
+</p>
+
+
+---
+
+<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/Naveen-peace/Naveen-peace/output/github-contribution-grid-snake.svg" width="95%" alt="GitHub Contribution Snake"/>
+  </picture>
+</p>
+
+---
+
+<!-- CONNECT -->
+
+<h2 align="center">📬 Connect With Me</h2>
+
+<table border="0" align="center">
+  <tr>
+    <td align="center" width="220" style="padding: 16px;">
+      <a href="https://www.linkedin.com/in/naveen-kumar-s2014/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=linkedin" width="60" height="60" alt="LinkedIn"/>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-2E6F40?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F2515" alt="LinkedIn"/>
+      </a>
+      <br/>
+      <sub><b>Professional Network</b></sub>
+    </td>
+
+  <td align="center" width="220" style="padding: 16px;">
+      <a href="https://github.com/Naveen-peace" target="_blank">
+        <img src="https://skillicons.dev/icons?i=github" width="60" height="60" alt="GitHub"/>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/GitHub-Follow-2E6F40?style=for-the-badge&logo=github&logoColor=white&labelColor=0F2515" alt="GitHub"/>
+      </a>
+      <br/>
+      <sub><b>Projects & Code</b></sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="220" style="padding: 16px;">
+      <a href="mailto:naveenkumarsri.14@gmail.com">
+        <img src="https://skillicons.dev/icons?i=gmail" width="60" height="60" alt="Email"/>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Email-Contact-2E6F40?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F2515" alt="Email"/>
+      </a>
+      <br/>
+      <sub><b>Direct Contact</b></sub>
+    </td>
+
+  <td align="center" width="220" style="padding: 16px;">
+      <a href="https://naveenkumarprofile.netlify.app/" target="_blank">
+        <img src="https://skillicons.dev/icons?i=vercel" width="60" height="60" alt="Portfolio"/>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Portfolio-Explore-2E6F40?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F2515" alt="Portfolio"/>
+      </a>
+      <br/>
+      <sub><b>Personal Website</b></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>Learning • Practising • Improving • Building</b>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2515,50:2E6F40,100:0F2515&height=100&section=footer"
+    width="100%"
+    alt="Green Footer"
+  />
+</p>
